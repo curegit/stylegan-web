@@ -7,7 +7,7 @@ This repository consists of the following two submodules:
 - [StyleGAN FastAPI](https://github.com/curegit/stylegan-fastapi)
 - [StyleGAN Vue](https://github.com/curegit/stylegan-vue)
 
-## Compose Locally
+## Compose Up Locally
 
 ```sh
 git clone --recursive https://github.com/curegit/stylegan-web.git
