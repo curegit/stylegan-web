@@ -1,7 +1,7 @@
-FROM python:3.13
-RUN apt-get update && apt-get install -y --no-install-recommends libhdf5-dev
+FROM python:3.15
 WORKDIR /server/
 COPY ./app/ ./
+RUN pip3 install --no-cache-dir -U torch --index-url https://download.pytorch.org/whl/cpu
 RUN pip3 install --no-cache-dir -U -r guni/requirements.txt
 COPY config.toml ./
 ENV STYLEGAN_TOML=config.toml
