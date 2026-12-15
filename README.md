@@ -20,9 +20,9 @@ docker compose up
 
 ```sh
 # API Server
-docker run -d -p 8000:8000 "ghcr.io/curegit/stylegan-web-server:master"
+docker run -d -p 8000:8000 --pull always "ghcr.io/curegit/stylegan-web-server:master"
 # Client
-docker run -d -p 8080:80 --env VITE_STYLEGAN_API="http://localhost:8000" "ghcr.io/curegit/stylegan-web-client:master"
+docker run -d -p 5173:5173 --env VITE_STYLEGAN_API="http://localhost:8000" --pull always "ghcr.io/curegit/stylegan-web-client:master"
 ```
 
 ## License
