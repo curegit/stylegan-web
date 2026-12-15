@@ -1,6 +1,6 @@
 title = "StyleGAN API"
 version = "1.0.0"
-description = "Simplified Web REST API of the StyleGAN"
+description = "A simple REST API for StyleGAN models, built with FastAPI"
 docs = true
 redoc = true
 lossy = false
@@ -15,26 +15,26 @@ origins = ["*"]
 
 [models]
 [models.ffhq]
-file = "core/models/ffhq.hdf5"
+file = "core/models/ffhq.pt"
 name = "FFHQ"
 description = "Flickr-Faces-HQ"
 
 [models.afhq]
-file = "core/models/afhq.hdf5"
+file = "core/models/afhq.pt"
 name = "AFHQ"
 description = "Animal Faces-HQ"
 
 [models.anime]
-file = "core/models/anime.hdf5"
+file = "core/models/anime.pt"
 name = "Anime"
 description = "Anime Faces"
 
 [models.mnist]
-file = "core/models/mnist.hdf5"
+file = "core/models/mnist.pt"
 name = "MNIST"
 description = "Hand-written grayscale digits from 0-9"
 
 [models.k49]
-file = "core/models/k49.hdf5"
+file = "core/models/k49.pt"
 name = "Kuzushiji-49"
 description = "48 Hiragana characters and one Hiragana iteration mark"
